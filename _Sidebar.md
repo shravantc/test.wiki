@@ -1,2 +1,2 @@
-### [Menu](Home)  
+### [Menu](./)  
 ### [Menu](Home)  
